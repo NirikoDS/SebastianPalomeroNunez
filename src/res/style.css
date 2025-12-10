@@ -1,0 +1,44 @@
+/* style.css */
+.list-view .scroll-bar:vertical .increment-button,
+.list-view .scroll-bar:vertical .decrement-button {
+    -fx-background-color: transparent; /* change background to red */
+}
+
+/* optional: change the arrow shape color */
+.list-view .scroll-bar:vertical .increment-arrow,
+.list-view .scroll-bar:vertical .decrement-arrow {
+    -fx-background-color: transparent; /* arrow itself */
+}
+
+/* Hide the arrow buttons on vertical scrollbar */
+.list-view .scroll-bar:vertical .increment-button,
+.list-view .scroll-bar:vertical .decrement-button {
+    -fx-pref-height: 0;
+    -fx-max-height: 0;
+    -fx-min-height: 0;
+    -fx-background-color: transparent;
+}
+
+
+.list-view:focused {
+    -fx-background-insets: 0;
+}
+
+.button {
+    -fx-text-fill: black;
+}
+
+.button:hover {
+    -fx-cursor: hand; /* cursor changes to hand on hover */
+}
+
+/* NO GRAY BACKGROUND AFTER SELECTING*/
+.list-cell {
+    -fx-background-color: transparent !important;
+}
+.list-cell:selected {
+    -fx-background-color: transparent !important;
+}
+.list-cell:hover {
+    -fx-background-color: transparent !important;
+}
